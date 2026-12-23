@@ -50,6 +50,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 - [Sketch MCP Server](https://www.sketch.com/docs/mcp-server/) (official) - Sketch's built-in local MCP server in the Mac app: the agent reads and changes the open document, exports assets for handoff, audits the design system and builds new screens from existing components.
 - [Framer MCP](https://www.framer.com/developers/mcp) (official) - Framer's hosted MCP server: the agent inspects a Framer project, creates pages and edits layouts across breakpoints with the project's own components, manages CMS collections and works on a branch for review.
 - [Webflow MCP server](https://developers.webflow.com/mcp) (official) - Webflow's hosted MCP server: the agent builds and edits a site's elements, classes, components and variables, creates pages, manages CMS collections, assets and custom code, and reads site analytics.
+- [Underpaint](https://github.com/mikamika06/underpaint) - A Figma-style editor with an MCP server in one binary: the agent designs app and web screens as text, people edit them on the canvas, and they export to React and HTML.
 
 ### Canva and Affinity
 
