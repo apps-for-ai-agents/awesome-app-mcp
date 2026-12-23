@@ -147,6 +147,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 
 - [Godot AI](https://github.com/hi-godot/godot-ai) - A Godot editor add-on with a Python MCP server: the agent builds scenes, edits scripts, connects signals and runs tests in the open Godot 4.7+ editor.
 - [Godot MCP Native](https://github.com/yurineko73/Godot-MCP-Native) - A Godot plugin that runs the MCP server inside the editor with no Node.js: 158 tools for nodes, scenes, scripts, debugging and project settings, plus a gdmcp CLI for shell agents.
+- [Ledge](https://github.com/mikamika06/ledge) - Plays Godot 4 platformer scenes headless through an MCP server and CLI, and tells the agent why a level cannot be finished, such as a jump that is too high, in Godot pixels.
 
 ### Roblox Studio
 
