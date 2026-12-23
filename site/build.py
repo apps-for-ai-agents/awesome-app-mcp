@@ -92,12 +92,12 @@ def body(items):
             if sub:
                 parts.append(f'<h3 id="{anchor(sub)}">{html.escape(sub)}</h3>')
             parts.append('<div class="grid">')
-            for k, it in enumerate(entries):
+            for it in entries:
                 text = " ".join([plain(it["name"]), plain(it["description"]), it["url"], sub or "", name,
                                  "official" if it["official"] else ""]).lower()
                 badge = '<span class="off">official</span>' if it["official"] else ""
                 parts.append(
-                    f'<a class="card" style="animation-delay:{min(k, 24) * 18}ms" href="{html.escape(it["url"])}" '
+                    f'<a class="card" href="{html.escape(it["url"])}" '
                     f'data-s="{html.escape(name)}" data-t="{html.escape(text)}">'
                     f'<h4 class="n">{rich(it["name"])}{badge}</h4>'
                     f'<p class="h">{html.escape(where(it["url"]))}</p>'
@@ -170,7 +170,7 @@ def main():
                 .replace("{{REPO}}", REPO)
                 .replace("{{CHECKED}}", html.escape(checked))
                 .replace("{{COUNT}}", str(len(items)))
-                .replace("{{STATS}}", "".join(f'<div class="stat"><b data-n="{n}">{n}</b><span>{l}</span></div>' for n, l in stats))
+                .replace("{{STATS}}", "".join(f'<div class="stat"><b>{n}</b><span>{l}</span></div>' for n, l in stats))
                 .replace("{{JSONLD}}", jsonld(items, modified))
                 .replace("{{BODY}}", body(items)))
     if out.exists():

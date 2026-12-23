@@ -41,14 +41,4 @@
   const fromQuery = decodeURIComponent(location.search.match(/[?&]q=([^&]+)/)?.[1] || '');
   if (fromQuery) q.value = fromQuery;
   apply();
-
-  document.querySelectorAll('.stat b').forEach(b => {
-    const n = +b.dataset.n, t0 = performance.now();
-    const f = t => {
-      const p = Math.min((t - t0) / 900, 1);
-      b.textContent = Math.round(n * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(f);
-    };
-    requestAnimationFrame(f);
-  });
 })();
