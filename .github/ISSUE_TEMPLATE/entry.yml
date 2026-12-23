@@ -1,0 +1,56 @@
+name: Suggest an entry
+description: Add an MCP server or bridge that lets an AI agent drive an app
+title: "Add "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://github.com/you/your-app-mcp
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app does it drive?
+      placeholder: Blender, Figma, Unity, Ableton, KiCad...
+    validations:
+      required: true
+  - type: textarea
+    id: line
+    attributes:
+      label: One line for the list
+      description: Which app it drives, how (MCP server and add-on, editor plugin, CLI...), and what an agent can do with it, in one true sentence.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Design and 2D graphics
+        - 3D
+        - Game engines
+        - Minecraft and voxel worlds
+        - Audio and music
+        - Video, motion and streaming
+        - CAD, BIM and GIS
+        - Electronics
+        - Office and documents
+        - Browsers
+        - Operating systems and any app
+        - Other lists
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checks
+      options:
+        - label: I ran it or read its code; it works today and is not only a plan
+          required: true
+        - label: It has a commit in the last six months
+          required: true
+        - label: It is marked official only if the app's own maker publishes it
+          required: true

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{BASE}}">
+<link rel="alternate" type="text/plain" title="llms.txt" href="{{BASE}}llms.txt">
+<link rel="alternate" type="application/json" title="Entries as JSON" href="{{BASE}}entries.json">
+<meta name="theme-color" content="#0e1016">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{BASE}}">
+<meta property="og:title" content="Awesome App MCP">
+<meta property="og:description" content="{{DESC}}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body>
+<main>
+<header class="hero">
+<h1><img class="banner" src="media/banner.svg" width="1280" height="400" alt="Awesome App MCP: MCP servers that let AI agents drive real apps"></h1>
+<p class="tag"><b>MCP servers and bridges that let Claude Code, Cursor, Codex and other AI agents drive real apps: Blender, Figma, Unity, Godot, Ableton, DaVinci Resolve, KiCad, FreeCAD, Minecraft, Excel and more.</b><br>{{COUNT}} entries, each opened before it went in, last checked {{CHECKED}}. Official servers are marked.</p>
+<div class="stats">{{STATS}}</div>
+</header>
+<div class="bar">
+<label class="search"><span>find</span><input id="q" type="search" placeholder="blender, figma, unity, godot, ableton, kicad, excel..." autocomplete="off" aria-label="Filter entries"><kbd>/</kbd></label>
+<div class="chips" id="chips"></div>
+<div class="count" id="count">{{COUNT}} entries</div>
+</div>
+{{BODY}}
+<p class="empty" id="empty" hidden>nothing matches</p>
+<footer>
+<a href="{{REPO}}">Source on GitHub</a> · <a href="{{REPO}}/issues/new?template=entry.yml">Suggest an entry</a> · <a href="{{REPO}}/blob/main/CONTRIBUTING.md">Rules for entries</a> · <a href="llms.txt">llms.txt</a> · <a href="entries.json">entries.json</a><br>
+"Official" means the app's own maker publishes the entry; everything else is a community project. This page is built from the list's README on every change. CC0.
+</footer>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+name: Links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  format:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python site/build.py --check
+  links:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept 200,206,429
+            --exclude "^https://mikamika06\.github\.io/awesome-app-mcp"
+            --exclude "^https://helpx\.adobe\.com/"
+            --exclude "^https://projects\.blender\.org/"
+            --exclude "^https://github\.com/mikamika06/awesome-app-mcp/(issues/new|actions)"
+            README.md CONTRIBUTING.md
+          fail: true
