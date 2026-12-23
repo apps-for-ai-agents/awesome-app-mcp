@@ -162,6 +162,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 - [bevy_brp_mcp](https://github.com/natepiano/bevy_brp) - An MCP server over the Bevy Remote Protocol: the agent launches Bevy apps, queries and mutates entities, components and resources, watches changes, and with bevy_brp_extras takes screenshots and sends keys.
 - [RPG Maker MZ MCP Server](https://github.com/Redseb/rpgmaker-mz-mcp) - An MCP server for RPG Maker MZ projects: the agent writes actors, skills, items, enemies, maps, tiles and events straight into the project data, with a Claude Code plugin that adds authoring skills.
 - [GameMaker MCP Server](https://github.com/yearningss/gamemaker-mcp) - An MCP server for GameMaker projects: the agent inspects and edits objects, rooms, sprites and GML in a .yyp project with guarded writes, runs static checks, and compiles or runs it through Igor.
+- [Playset](https://github.com/mikamika06/playset) - A small 3D game engine in one binary with an MCP server: the agent builds a game from ready blocks and prefabs, bots playtest it at three skill levels, and it exports as one HTML file.
 
 ## Minecraft and voxel worlds
 
