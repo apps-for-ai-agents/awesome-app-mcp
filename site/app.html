@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{HEAD}}
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body class="sub">
+<a class="skip" href="#table">Skip to the table</a>
+<header class="a-hero">
+<nav class="nav" aria-label="Site">
+<a class="brand" href="../" aria-label="Awesome App MCP home"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><rect x="10" y="12" width="44" height="32" rx="6" fill="none" stroke="currentColor" stroke-width="4.5"/><rect x="17" y="19" width="7" height="18" rx="2" fill="currentColor"/><path d="M24 53h16" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><span>Awesome App MCP</span></a>
+<a href="../#list">Search {{COUNT}} entries</a>
+<a href="../#browse">Browse by app</a>
+<a class="gh" href="{{REPO}}">GitHub</a>
+</nav>
+<div class="a-top">
+<div class="a-copy">
+<ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Awesome App MCP</a></li><li aria-current="page">{{H1}}</li></ol>
+<h1>{{H1}}</h1>
+<p class="a-intro">{{INTRO}}</p>
+<p class="a-stat">{{STAT}}</p>
+</div>
+<div class="a-obj" data-scene="{{SCENE}}" aria-hidden="true"><img class="poster" src="../media/scene-{{SCENE}}.webp" width="720" height="720" alt="" decoding="async"></div>
+</div>
+</header>
+<main>
+<section class="a-sec" id="table" aria-labelledby="t-h">
+<div class="wrap">
+<h2 id="t-h">{{H1}} compared</h2>
+<div class="t-wrap">
+<table class="tbl">
+<thead><tr><th scope="col">Name</th><th scope="col">Maker</th><th scope="col">What the agent can do</th><th scope="col">Stars</th><th scope="col">Last commit</th></tr></thead>
+{{TBODY}}
+</table>
+</div>
+</div>
+</section>
+<section class="a-sec" aria-labelledby="add-h">
+<div class="wrap add">
+<h2 id="add-h">How to add one to Claude Code</h2>
+<p>Each entry's README or the maker's page has the exact setup. In Claude Code, a local server is added with <code>claude mcp add &lt;name&gt; -- &lt;command&gt;</code> and a hosted one with <code>claude mcp add --transport http &lt;name&gt; &lt;url&gt;</code>. Some entries also need an add-on or plugin inside the app; their README says so.</p>
+</div>
+</section>
+<section class="a-sec" aria-labelledby="faq-h">
+<div class="wrap q-in">
+<h2 id="faq-h">Questions</h2>
+<div class="faqs">{{FAQ}}</div>
+</div>
+</section>
+<section class="a-sec" aria-labelledby="more-h">
+<div class="wrap">
+<h2 id="more-h">More MCP servers</h2>
+<ul class="more">{{MORE}}</ul>
+</div>
+</section>
+</main>
+{{FOOT}}
+<script src="../app.js" defer></script>
+</body>
+</html>

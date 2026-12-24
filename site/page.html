@@ -1,42 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{TITLE}}</title>
-<meta name="description" content="{{DESC}}">
-<link rel="canonical" href="{{BASE}}">
-<link rel="alternate" type="text/plain" title="llms.txt" href="{{BASE}}llms.txt">
-<link rel="alternate" type="application/json" title="Entries as JSON" href="{{BASE}}entries.json">
-<meta name="theme-color" content="#0e1016">
-<meta property="og:type" content="website">
-<meta property="og:url" content="{{BASE}}">
-<meta property="og:title" content="Awesome App MCP">
-<meta property="og:description" content="{{DESC}}">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+{{HEAD}}
 <script type="application/ld+json">{{JSONLD}}</script>
 </head>
-<body>
-<main>
-<header class="hero">
-<h1><img class="banner" src="media/banner.svg" width="1280" height="400" alt="Awesome App MCP: MCP servers that let AI agents drive real apps"></h1>
-<p class="tag"><b>MCP servers and bridges that let Claude Code, Cursor, Codex and other AI agents drive real apps: Blender, Figma, Unity, Godot, Ableton, DaVinci Resolve, KiCad, FreeCAD, Minecraft, Excel and more.</b><br>{{COUNT}} entries, each opened before it went in, last checked {{CHECKED}}. Official servers are marked.</p>
-<div class="stats">{{STATS}}</div>
-</header>
-<div class="bar">
-<label class="search"><span>find</span><input id="q" type="search" placeholder="blender, figma, unity, godot, ableton, kicad, excel..." autocomplete="off" aria-label="Filter entries"><kbd>/</kbd></label>
-<div class="chips" id="chips"></div>
-<div class="count" id="count">{{COUNT}} entries</div>
+<body class="home">
+<a class="skip" href="#list">Skip to the list</a>
+<header class="hero" id="top">
+<div class="stage" data-scene="hero" aria-hidden="true"><picture><source media="(max-width: 900px)" srcset="media/hero-m.webp" width="800" height="800"><img class="poster" src="media/hero.webp" width="1400" height="1200" alt="" fetchpriority="high" decoding="async"></picture></div>
+<nav class="nav" aria-label="Site">
+<a class="brand" href="./" aria-label="Awesome App MCP home"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><rect x="10" y="12" width="44" height="32" rx="6" fill="none" stroke="currentColor" stroke-width="4.5"/><rect x="17" y="19" width="7" height="18" rx="2" fill="currentColor"/><path d="M24 53h16" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><span>Awesome App MCP</span></a>
+<a href="#list">Search</a>
+<a href="#browse">Browse by app</a>
+<a href="#questions">Questions</a>
+<a class="gh" href="{{REPO}}">GitHub</a>
+</nav>
+<div class="intro">
+<h1><span class="h1-name">{{H1_NAME}}</span><span class="vh">: </span><span class="h1-sub">{{H1_SUB}}</span></h1>
+<p class="ctas"><a class="cta" href="#list">Search {{COUNT}} entries</a><a class="cta ghost" href="#browse">Browse by app</a></p>
 </div>
+<div class="finder" id="finder">
+<div class="panel" role="search">
+<label class="p-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="hq" type="search" value="{{HERO_Q}}" autocomplete="off" spellcheck="false" aria-label="Search the list" aria-controls="hits"><span class="caret" aria-hidden="true"></span></label>
+<ul class="hits" id="hits" aria-live="polite">{{HITS}}</ul>
+<p class="p-foot"><span id="hcount">{{HITS_COUNT}}</span><a href="#list" id="hall">See them all <kbd>↵</kbd></a></p>
+</div>
+</div>
+</header>
+<main>
+<section class="about" aria-label="About the list">
+<p class="about-text" data-words>{{ABOUT}}</p>
+</section>
+<section class="browse" id="browse" aria-labelledby="browse-h">
+<div class="wrap">
+<div class="sec-head">
+<h2 id="browse-h">Browse by app</h2>
+<p class="sec-line">{{PAGES}} pages, one per app or family of apps. Each puts its servers in one table: official or community, what the agent can do, stars and last commit.</p>
+</div>
+<div class="b-grid">{{BROWSE}}</div>
+</div>
+</section>
+<div id="list" class="list-anchor"></div>
+<div class="listing">
+<div class="bar" id="bar">
+<div class="bar-in">
+<label class="search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="blender, figma, unity, godot, ableton, kicad, excel..." autocomplete="off" spellcheck="false" aria-label="Filter entries"><kbd>/</kbd></label>
+<p class="count" id="count" aria-live="polite">{{COUNT}} entries</p>
+<div class="chips" id="chips" role="group" aria-label="Show">
+<button type="button" class="chip on" data-c="All" aria-pressed="true">All</button>
+<button type="button" class="chip" data-c="Official" aria-pressed="false">Official</button>
+{{CHIPS}}
+</div>
+</div>
+</div>
+<div class="entries">
 {{BODY}}
-<p class="empty" id="empty" hidden>nothing matches</p>
-<footer>
-<a href="{{REPO}}">Source on GitHub</a> · <a href="{{REPO}}/issues/new?template=entry.yml">Suggest an entry</a> · <a href="{{REPO}}/blob/main/CONTRIBUTING.md">Rules for entries</a> · <a href="llms.txt">llms.txt</a> · <a href="entries.json">entries.json</a><br>
-"Official" means the app's own maker publishes the entry; everything else is a community project. This page is built from the list's README on every change. CC0.
-</footer>
+</div>
+<p class="empty" id="empty" hidden>Nothing matches that. Try a shorter word, or <button type="button" id="reset">show every entry</button>.</p>
+</div>
+<section class="counts" id="what-counts" aria-labelledby="counts-h">
+<div class="wrap counts-in">
+<div class="counts-copy">
+<h2 id="counts-h">How entries are chosen</h2>
+<p>{{COUNTS}}</p>
+<p class="counts-not">{{EXCL}}</p>
+</div>
+<figure class="loop" aria-hidden="true">
+<svg viewBox="0 0 420 420" width="420" height="420">
+<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ee7ff"/><stop offset="1" stop-color="#ffbf47"/></linearGradient></defs>
+<circle class="l-ring" cx="210" cy="210" r="150"/>
+<g class="l-node" style="--d:0"><circle cx="210" cy="60" r="7"/><text x="210" y="32" text-anchor="middle">opens the app</text></g>
+<g class="l-node" style="--d:1"><circle cx="340" cy="285" r="7"/><text x="328" y="322" text-anchor="middle">changes it with its tools</text></g>
+<g class="l-node" style="--d:2"><circle cx="80" cy="285" r="7"/><text x="94" y="322" text-anchor="middle">reads the result back</text></g>
+<g class="l-agent"><path class="l-arc" d="M113.6 95.1A150 150 0 0 1 210 60"/><circle r="11"/></g>
+<text class="l-mid" x="210" y="204" text-anchor="middle">agent</text>
+<text class="l-mid2" x="210" y="228" text-anchor="middle">+ real app</text>
+</svg>
+</figure>
+</div>
+</section>
+<section class="questions" id="questions" aria-labelledby="faq-h">
+<div class="wrap q-in">
+<h2 id="faq-h">Questions</h2>
+<div class="faqs">{{FAQ}}</div>
+</div>
+</section>
 </main>
+{{FOOT}}
 <script src="app.js" defer></script>
 </body>
 </html>

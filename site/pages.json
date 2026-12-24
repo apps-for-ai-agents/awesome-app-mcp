@@ -1,0 +1,1408 @@
+[
+ {
+  "slug": "browser-mcp",
+  "label": "Browsers",
+  "part": "Browsers",
+  "app": "browser",
+  "title": "Browser MCP servers: Playwright, Chrome, Firefox",
+  "h1": "Browser MCP servers for AI agents",
+  "meta": "Playwright MCP, Chrome DevTools MCP and Firefox MCP, all official, plus agent-browser and Browser MCP: how each lets an AI agent drive a real browser.",
+  "intro": "Three browser makers publish MCP servers. Microsoft's Playwright MCP drives Chromium, Firefox or WebKit through accessibility snapshots, Google's Chrome DevTools MCP works in a live Chrome with console and network access, and Mozilla's Firefox MCP uses WebDriver BiDi. Two community tools follow: Vercel Labs' agent-browser CLI, and Browser MCP, which uses your own signed-in Chrome profile.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "What is the difference between Playwright MCP and Chrome DevTools MCP?",
+    "a": "Playwright MCP, from Microsoft, drives Chromium, Firefox or WebKit through accessibility snapshots instead of screenshots. Chrome DevTools MCP, from Google, works in a live Chrome and also reads console messages and network requests and takes screenshots, which suits debugging a page you are building."
+   },
+   {
+    "q": "Can an AI agent use my logged-in browser?",
+    "a": "Browser MCP does that: an MCP server and Chrome extension let the agent use your own Chrome profile, with the sites you are signed in to, in tabs of its own. Chrome DevTools MCP also connects to a live Chrome."
+   },
+   {
+    "q": "Is there an official browser MCP server?",
+    "a": "Yes, three: Playwright MCP from Microsoft, Chrome DevTools MCP from Google and Firefox MCP from Mozilla. They are listed first, each with a link to its maker's repository. The community agent-browser CLI and Browser MCP follow."
+   }
+  ],
+  "more": [
+   "desktop-automation-mcp",
+   "excel-word-powerpoint-mcp",
+   "obsidian-zotero-anki-mcp"
+  ],
+  "names": [
+   "Chrome DevTools MCP",
+   "Playwright MCP",
+   "Firefox MCP",
+   "agent-browser",
+   "Browser MCP"
+  ]
+ },
+ {
+  "slug": "figma-mcp",
+  "label": "Figma",
+  "part": "Design and 2D graphics / Figma",
+  "app": "Figma",
+  "title": "Figma MCP servers: official and community, compared",
+  "h1": "Figma MCP servers",
+  "meta": "Figma's official MCP server and three community ones, Framelink, Talk to Figma and Figma Console: what each lets Claude Code or Cursor do in Figma.",
+  "intro": "Figma publishes its own MCP server, remote or local from the desktop app, that lets an agent read design context, variables and components and write frames and components. Three community servers cover other jobs: Framelink simplifies Figma API data for coding agents, Talk to Figma edits the open document through a plugin, and Figma Console syncs tokens and audits design systems.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Does Figma have an official MCP server?",
+    "a": "Yes. Figma's own MCP server runs remotely or locally from the Figma desktop app. The agent reads design context, variables and components and can write frames and components. Setup is in Figma's developer docs, linked in the table."
+   },
+   {
+    "q": "Which Figma MCP server should I use with Claude Code?",
+    "a": "Start with Figma's official server if your team already uses it. Framelink suits implementing designs in code, since it simplifies layout and styling data from the Figma API. Talk to Figma and Figma Console edit the open file through a plugin, for frames, tokens and components."
+   },
+   {
+    "q": "Can an AI agent edit a Figma file, not only read it?",
+    "a": "Yes. Talk to Figma MCP edits the open document through a Figma plugin and a WebSocket relay, creating frames, text and shapes and setting auto layout. Figma Console MCP creates components and frames through its Desktop Bridge plugin, and Figma's official server writes frames and components."
+   }
+  ],
+  "more": [
+   "penpot-sketch-framer-webflow-mcp",
+   "excalidraw-miro-drawio-mcp",
+   "canva-mcp",
+   "photoshop-illustrator-indesign-mcp"
+  ],
+  "names": [
+   "Figma MCP server",
+   "Framelink MCP for Figma",
+   "Talk to Figma MCP",
+   "Figma Console MCP"
+  ]
+ },
+ {
+  "slug": "blender-mcp",
+  "label": "Blender",
+  "part": "3D / Blender",
+  "app": "Blender",
+  "title": "Blender MCP servers: official and community, compared",
+  "h1": "Blender MCP servers",
+  "meta": "Blender Lab's official MCP server, MCP for Blender (formerly blender-mcp), rust-blender-mcp and Baku compared: how Claude and other agents work in Blender.",
+  "intro": "Blender has an official MCP server: Blender Lab's own server and add-on lets an agent run Python in a live or background Blender, summarize blend files, capture screenshots and render. The best-known community server, MCP for Blender (formerly blender-mcp), builds scenes in live Blender and imports Poly Haven and Sketchfab assets. rust-blender-mcp and the headless Baku follow.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Does Blender have an official MCP server?",
+    "a": "Yes. Blender Lab, Blender's own group for experimental projects, publishes an MCP server and add-on at projects.blender.org/lab/blender_mcp. The agent runs Python in a live or background Blender, summarizes blend files, captures screenshots and renders."
+   },
+   {
+    "q": "What happened to blender-mcp?",
+    "a": "The community server ahujasid/blender-mcp is now called MCP for Blender, at github.com/ahujasid/mcp-for-blender, and the old address redirects there. It is an MCP server and Blender add-on: the agent runs Python in live Blender, builds scenes and imports Poly Haven and Sketchfab assets."
+   },
+   {
+    "q": "Can Claude use Blender?",
+    "a": "Yes. With any of the servers on this page, Claude or Claude Code runs Python inside Blender through MCP to build and edit scenes and render. The official server and MCP for Blender work with a running Blender through an add-on, and Baku runs Blender headless."
+   }
+  ],
+  "more": [
+   "maya-3ds-max-cinema-4d-mcp",
+   "houdini-substance-mcp",
+   "threejs-gaussian-splat-mcp",
+   "unity-mcp"
+  ],
+  "names": [
+   "Blender MCP (Blender Lab)",
+   "MCP for Blender",
+   "rust-blender-mcp",
+   "Baku"
+  ]
+ },
+ {
+  "slug": "obsidian-zotero-anki-mcp",
+  "label": "Obsidian, Zotero and Anki",
+  "part": "Office and documents / Obsidian, Zotero and Anki",
+  "app": "Obsidian, Zotero or Anki",
+  "title": "Obsidian, Zotero and Anki MCP servers",
+  "h1": "MCP servers for Obsidian, Zotero and Anki",
+  "meta": "Obsidian's official CLI, the Local REST API plugin with MCP, Zotero MCP and Anki MCP Server: how an AI agent reads and writes notes, papers and flashcards.",
+  "intro": "Obsidian's own command-line interface talks to the running app, so an agent can open, read, create and move notes, search the vault and query Bases. The Local REST API plugin serves an MCP server from inside Obsidian. Zotero MCP searches a Zotero library by text or meaning and reads PDFs and annotations, and Anki MCP Server reviews and creates cards.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Is there an official Obsidian MCP server?",
+    "a": "Obsidian publishes an official CLI rather than an MCP server: it talks to the running app, and an agent can open, read, create and move notes, search the vault and query Bases. For MCP itself, the Local REST API plugin serves an MCP server from inside Obsidian."
+   },
+   {
+    "q": "How do I connect Claude to Zotero?",
+    "a": "Use Zotero MCP, an MCP server, CLI and Zotero plugin. Once it is added to Claude, the agent searches your library by text or meaning, reads PDFs and annotations and places highlights. The setup steps are in its GitHub README, linked in the table."
+   },
+   {
+    "q": "Can an AI agent make Anki flashcards?",
+    "a": "Yes. Anki MCP Server, also shipped as an Anki add-on that runs inside Anki, lets the agent create notes and note types, import cards, and review due cards and rate them."
+   }
+  ],
+  "more": [
+   "excel-word-powerpoint-mcp",
+   "google-docs-libreoffice-mcp",
+   "browser-mcp"
+  ],
+  "names": [
+   "Obsidian CLI",
+   "Zotero MCP",
+   "Local REST API with MCP",
+   "Anki MCP Server"
+  ]
+ },
+ {
+  "slug": "unity-mcp",
+  "label": "Unity",
+  "part": "Game engines / Unity",
+  "app": "Unity",
+  "title": "Unity MCP servers: official CLI and community, compared",
+  "h1": "Unity MCP servers",
+  "meta": "Unity's own CLI and Pipeline package, MCP for Unity from CoplayDev and AI Game Developer: how Claude Code and other agents drive the Unity Editor.",
+  "intro": "Unity's own route is the Unity CLI with the Pipeline package: the agent drives a running Editor through the unity command, unity eval or the unity mcp server to compile and run. Two community servers follow. MCP for Unity from CoplayDev creates scenes and GameObjects, edits C# and runs tests, and AI Game Developer edits scenes and prefabs and compiles C# with Roslyn.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Does Unity have an official MCP server?",
+    "a": "Yes, as part of the Unity CLI with the Unity Pipeline package. The agent drives a running Unity Editor through the unity command, unity eval or the unity mcp server, to compile and run. Unity documents it at docs.unity.com, linked in the table."
+   },
+   {
+    "q": "Is Unity CLI better than MCP?",
+    "a": "In Unity's case they are one route: the Unity CLI includes a unity mcp server, so an agent can use plain commands or MCP tools against the same running Editor. Community servers such as MCP for Unity add their own tools for scenes, GameObjects and tests."
+   },
+   {
+    "q": "Which Unity MCP server should I use?",
+    "a": "For Unity's own tooling, start with the Unity CLI and Pipeline package. MCP for Unity from CoplayDev is the most used community server here and covers scenes, GameObjects, C# scripts, assets, tests and builds. AI Game Developer adds generated skills, Roslyn compilation and screenshots."
+   }
+  ],
+  "more": [
+   "unreal-engine-mcp",
+   "godot-mcp",
+   "roblox-studio-mcp",
+   "bevy-cocos-defold-playcanvas-mcp",
+   "game-development-mcp"
+  ],
+  "names": [
+   "Unity CLI and Unity Pipeline",
+   "MCP for Unity",
+   "AI Game Developer (Unity-MCP)"
+  ]
+ },
+ {
+  "slug": "godot-mcp",
+  "label": "Godot",
+  "part": "Game engines / Godot",
+  "app": "Godot",
+  "title": "Godot MCP servers for Claude Code and other agents",
+  "h1": "Godot MCP servers",
+  "meta": "Godot AI and Godot MCP Native, two community MCP servers that run in the Godot editor: what each lets Claude Code build, edit and test in Godot 4.",
+  "intro": "Godot has no official MCP server on this list, so every entry is a community project. Godot AI is an editor add-on with a Python MCP server: the agent builds scenes, edits scripts, connects signals and runs tests in Godot 4.7 and later. Godot MCP Native runs the server inside the editor with no Node.js and has 158 tools.",
+  "generated": [
+   "G1",
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude Code make a Godot game?",
+    "a": "Claude Code can build and edit a Godot project through Godot AI or Godot MCP Native. Godot AI builds scenes, edits scripts, connects signals and runs tests in the open editor, and Godot MCP Native has 158 tools for nodes, scenes, scripts, debugging and project settings, plus a gdmcp CLI for shell agents."
+   }
+  ],
+  "more": [
+   "unity-mcp",
+   "unreal-engine-mcp",
+   "roblox-studio-mcp",
+   "bevy-cocos-defold-playcanvas-mcp",
+   "game-development-mcp"
+  ],
+  "names": [
+   "Godot AI",
+   "Godot MCP Native",
+   "Ledge"
+  ]
+ },
+ {
+  "slug": "excalidraw-miro-drawio-mcp",
+  "label": "Whiteboards and diagrams",
+  "part": "Design and 2D graphics / Whiteboards and diagrams",
+  "app": "whiteboard",
+  "title": "Excalidraw, Miro, draw.io and tldraw MCP servers",
+  "h1": "MCP servers for whiteboards and diagrams",
+  "meta": "Official MCP servers from draw.io, Excalidraw+, Miro and tldraw, plus two community ones: how an AI agent draws editable diagrams and boards you can keep.",
+  "intro": "Four whiteboard makers publish their own MCP servers. draw.io's turns XML, CSV or Mermaid into editable diagrams, Excalidraw+ builds editable scenes, charts and slides, Miro's writes diagrams, tables and timelines onto a board, and tldraw's draws live on a board inside chat. Community servers add a local Excalidraw canvas and control of a live draw.io diagram.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Is there an Excalidraw MCP server?",
+    "a": "Yes. Excalidraw+ has a hosted MCP server and an official CLI: the agent builds editable scenes, diagrams from Mermaid or JSON, charts, tables and slides. The community mcp_excalidraw adds a live local Excalidraw canvas where the agent creates, edits and exports diagrams."
+   },
+   {
+    "q": "Does Miro have an MCP server?",
+    "a": "Yes. Miro hosts an official MCP server: the agent creates boards, writes diagrams, tables, timelines and other items onto the canvas, and reads and searches board content. The setup guide is at developers.miro.com/docs/miro-mcp."
+   },
+   {
+    "q": "Can Claude draw a draw.io diagram?",
+    "a": "Yes. The official draw.io MCP servers turn XML, CSV or Mermaid into editable draw.io diagrams, shown inline in chat or opened in draw.io. The community Draw.io MCP server controls a live diagram through a browser extension or a built-in editor."
+   }
+  ],
+  "more": [
+   "figma-mcp",
+   "canva-mcp",
+   "rive-lottie-mcp"
+  ],
+  "names": [
+   "draw.io MCP Server",
+   "Excalidraw+ MCP",
+   "Miro MCP Server",
+   "tldraw MCP",
+   "mcp_excalidraw",
+   "Draw.io MCP server"
+  ]
+ },
+ {
+  "slug": "unreal-engine-mcp",
+  "label": "Unreal Engine",
+  "part": "Game engines / Unreal Engine",
+  "app": "Unreal Engine",
+  "title": "Unreal Engine MCP servers: built-in and community",
+  "h1": "Unreal Engine MCP servers",
+  "meta": "Unreal Editor's built-in MCP server, experimental since 5.8, plus EngineWire and UE-MCP: how an AI agent builds levels, Blueprints and materials in Unreal.",
+  "intro": "Unreal Editor has an MCP server built in since Unreal Engine 5.8, marked experimental: agents spawn and edit actors, build Blueprints and widgets and author materials. Two community servers also cover older versions: EngineWire, an editor plugin for UE 5.0 to 5.9, and UE-MCP for 5.4 to 5.9, which also edits Niagara, landscape, PCG and Sequencer.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Does Unreal Engine have an MCP server?",
+    "a": "Yes. Unreal Editor has an MCP server built in since 5.8, marked experimental. Agents spawn and edit actors, build Blueprints and widgets, and author materials and Niagara effects. Epic documents it on dev.epicgames.com, linked in the table."
+   },
+   {
+    "q": "Which Unreal MCP server works with UE 5.4?",
+    "a": "For versions before 5.8, use a community server. EngineWire supports UE 5.0 to 5.9 as an editor plugin, and UE-MCP supports 5.4 to 5.9 with a bridge plugin. Both work in the running editor."
+   }
+  ],
+  "more": [
+   "unity-mcp",
+   "godot-mcp",
+   "roblox-studio-mcp",
+   "blender-mcp",
+   "game-development-mcp"
+  ],
+  "names": [
+   "Unreal MCP",
+   "EngineWire",
+   "UE-MCP"
+  ]
+ },
+ {
+  "slug": "penpot-sketch-framer-webflow-mcp",
+  "label": "Penpot, Sketch, Framer and Webflow",
+  "part": "Design and 2D graphics / Penpot, Sketch, Framer, Webflow and other UI design tools",
+  "app": "Penpot, Sketch, Framer or Webflow",
+  "title": "Penpot, Sketch, Framer and Webflow MCP servers",
+  "h1": "MCP servers for Penpot, Sketch, Framer and Webflow",
+  "meta": "Official servers from all four makers: Penpot's MCP server and plugin, Sketch's built-in server in the Mac app, and hosted Framer and Webflow MCP servers.",
+  "intro": "Penpot, Sketch, Framer and Webflow each publish their own MCP server. Penpot's runs code through a plugin in an open design file, and Sketch's is built into the Mac app. Framer's and Webflow's are hosted: the agent edits pages, layouts and components, and on Webflow also CMS collections. Their links go to each maker's own setup page.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Does Framer have an MCP server?",
+    "a": "Yes. Framer hosts its own MCP server. The agent inspects a Framer project, creates pages and edits layouts across breakpoints with the project's own components. The setup guide is at framer.com/developers/mcp, linked in the table."
+   },
+   {
+    "q": "Does Webflow have an MCP server?",
+    "a": "Yes. Webflow hosts an official MCP server. The agent builds and edits a site's elements, classes, components and variables, creates pages and manages CMS collections. The setup guide is at developers.webflow.com/mcp."
+   },
+   {
+    "q": "Is there an MCP server for Penpot?",
+    "a": "Yes. Penpot ships an official MCP server and plugin in its own repository. The agent queries, transforms and creates elements in an open Penpot design file by running code through the plugin."
+   },
+   {
+    "q": "Does Sketch have an MCP server?",
+    "a": "Yes, a local MCP server built into the Sketch Mac app. The agent reads and changes the open document, exports assets for handoff and audits the design system. Sketch documents it at sketch.com/docs/mcp-server."
+   }
+  ],
+  "more": [
+   "figma-mcp",
+   "excalidraw-miro-drawio-mcp",
+   "rive-lottie-mcp"
+  ],
+  "names": [
+   "Penpot MCP server",
+   "Sketch MCP Server",
+   "Framer MCP",
+   "Webflow MCP server",
+   "Underpaint"
+  ]
+ },
+ {
+  "slug": "roblox-studio-mcp",
+  "label": "Roblox Studio",
+  "part": "Game engines / Roblox Studio",
+  "app": "Roblox Studio",
+  "title": "Roblox Studio MCP servers: official and community",
+  "h1": "Roblox Studio MCP servers",
+  "meta": "The MCP server built into Roblox Studio and the community Roblox Studio MCP for runtime work: what Claude and other agents can do in a Roblox experience.",
+  "intro": "Roblox Studio has an MCP server built in: the agent explores the data model, reads and edits scripts, runs Luau, inserts assets and starts play tests. The community Roblox Studio MCP, an MCP server with a Studio plugin, focuses on runtime work: it runs Luau in live server and client contexts and drives solo and multiplayer play tests.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "How do I enable MCP in Roblox Studio?",
+    "a": "Roblox Studio has the MCP server built in. Roblox's guide, Connect to the Roblox Studio MCP server, at create.roblox.com/docs/studio/mcp, has the steps. Once connected, the agent explores the data model, edits scripts, runs Luau and starts play tests."
+   },
+   {
+    "q": "What is the best Roblox MCP?",
+    "a": "Start with the server built into Roblox Studio, which covers the data model, scripts, Luau, assets and play tests. Add the community Roblox Studio MCP when you need runtime work: Luau in live server and client contexts, and solo or multiplayer play tests."
+   }
+  ],
+  "more": [
+   "unity-mcp",
+   "godot-mcp",
+   "minecraft-mcp",
+   "game-development-mcp"
+  ],
+  "names": [
+   "Roblox Studio MCP server",
+   "Roblox Studio MCP"
+  ]
+ },
+ {
+  "slug": "canva-mcp",
+  "label": "Canva and Affinity",
+  "part": "Design and 2D graphics / Canva and Affinity",
+  "app": "Canva or Affinity",
+  "title": "Canva and Affinity MCP servers for AI agents",
+  "h1": "Canva and Affinity MCP servers",
+  "meta": "Canva's remote MCP server and the local MCP server built into Affinity by Canva: what each lets Claude and other AI agents do with designs and documents.",
+  "intro": "Canva runs its own remote MCP server: the agent generates and edits designs, searches the design library, uploads assets and uses brand kits and templates. Affinity by Canva has a local MCP server built in, so Claude can run scripts in the open Affinity document for batch edits, renaming layers, resizing and export. Both link to Canva's own setup guides.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Does Canva have an MCP server?",
+    "a": "Yes. Canva runs an official remote MCP server, documented at canva.dev/docs/mcp. Connected to Claude or another MCP client, the agent generates and edits designs, searches your design library, uploads assets, uses brand kits and templates, and exports."
+   },
+   {
+    "q": "Can Claude use Canva?",
+    "a": "Yes, through Canva's official MCP server, which connects an MCP client such as Claude to your Canva account. The agent can then generate and edit designs, search your library and export. Canva's documentation at canva.dev/docs/mcp has the setup steps."
+   },
+   {
+    "q": "Does Affinity have an MCP server?",
+    "a": "Yes. Affinity by Canva has a built-in local MCP server. Claude runs scripts in the open Affinity document for batch edits, layer renaming, resizing and export. The setup guide is at affinity.studio/help/ai-connector-setup."
+   }
+  ],
+  "more": [
+   "figma-mcp",
+   "photoshop-illustrator-indesign-mcp",
+   "gimp-inkscape-krita-aseprite-mcp"
+  ],
+  "names": [
+   "Canva MCP",
+   "Affinity MCP server",
+   "Affiche"
+  ]
+ },
+ {
+  "slug": "davinci-resolve-mcp",
+  "label": "DaVinci Resolve",
+  "part": "Video, motion and streaming / DaVinci Resolve",
+  "app": "DaVinci Resolve",
+  "title": "DaVinci Resolve MCP server for Claude and other agents",
+  "h1": "DaVinci Resolve MCP server",
+  "meta": "The DaVinci Resolve MCP Server lets an agent edit timelines, organize the media pool, add markers, grade and queue renders through Resolve's scripting API.",
+  "intro": "DaVinci Resolve has no official MCP server on this list; the community DaVinci Resolve MCP Server works through Resolve's own scripting API. The agent edits timelines, organizes the media pool, adds review markers, grades and sets up renders in the running app. Servers for Premiere Pro, After Effects, Final Cut Pro, CapCut, Kdenlive, Shotcut and OBS are linked below.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Does DaVinci Resolve have MCP support?",
+    "a": "Not from Blackmagic on this list, as of the last check shown above. The community DaVinci Resolve MCP Server connects through Resolve's scripting API, so Claude and other agents can edit timelines, organize the media pool, add markers, grade and set up renders."
+   },
+   {
+    "q": "Can Claude edit videos in DaVinci Resolve?",
+    "a": "Yes, through the DaVinci Resolve MCP Server. Claude works on the running Resolve through its scripting API: it edits timelines, organizes the media pool, adds review markers, grades and sets up renders. Setup steps are in the server's GitHub README."
+   }
+  ],
+  "more": [
+   "premiere-pro-after-effects-mcp",
+   "final-cut-pro-mcp",
+   "capcut-mcp",
+   "kdenlive-shotcut-obs-mcp",
+   "touchdesigner-mcp"
+  ],
+  "names": [
+   "DaVinci Resolve MCP Server"
+  ]
+ },
+ {
+  "slug": "autocad-revit-fusion-inventor-mcp",
+  "label": "Fusion, AutoCAD, Revit and Inventor",
+  "part": "CAD, BIM and GIS / Fusion, AutoCAD, Revit and Inventor",
+  "app": "Autodesk",
+  "title": "AutoCAD, Revit, Fusion and Inventor MCP servers",
+  "h1": "MCP servers for Fusion, AutoCAD, Revit and Inventor",
+  "meta": "Autodesk's own MCP servers for Fusion, Revit and Inventor, plus community servers for AutoCAD and Revit: what an AI agent can model, query and change.",
+  "intro": "Autodesk publishes three MCP servers of its own: one built into Fusion desktop and switched on in Preferences, a Revit add-on for 2027.2 and later in technical preview, and a local server with the Assistant add-in for Inventor 2027.2. For AutoCAD the list has community servers, autocad-mcp and multiCAD-mcp, plus rvt-mcp for Revit 2022 to 2027.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Does Fusion 360 have an MCP server?",
+    "a": "Yes. Autodesk Fusion has its own MCP server built into the desktop app and switched on in Preferences. The agent creates and edits CAD geometry, runs commands and inspects designs. Autodesk's help page is linked in the table."
+   },
+   {
+    "q": "Is there an MCP server for AutoCAD?",
+    "a": "Not from Autodesk on this list. autocad-mcp drives AutoCAD LT 2024 and later or full AutoCAD on Windows through AutoLISP, or writes DXF headlessly. multiCAD-mcp drives AutoCAD, ZWCAD, GstarCAD and BricsCAD on Windows through COM."
+   },
+   {
+    "q": "Is there an MCP server for Revit?",
+    "a": "Yes. Autodesk's Revit Public MCP Server is an add-on for Revit 2027.2 and later, in technical preview, with read, write and experimental tool sets. For Revit 2022 to 2027, the community rvt-mcp queries and edits BIM elements and builds views, sheets and schedules."
+   }
+  ],
+  "more": [
+   "onshape-solidworks-catia-nx-mcp",
+   "freecad-mcp",
+   "archicad-tekla-mcp",
+   "rhino-grasshopper-mcp"
+  ],
+  "names": [
+   "Autodesk Fusion MCP Server",
+   "Revit Public MCP Server",
+   "Autodesk Inventor MCP Server",
+   "autocad-mcp",
+   "multiCAD-mcp",
+   "rvt-mcp"
+  ]
+ },
+ {
+  "slug": "kicad-mcp",
+  "label": "KiCad",
+  "part": "Electronics / KiCad",
+  "app": "KiCad",
+  "title": "KiCad MCP servers for PCB design with AI agents",
+  "h1": "KiCad MCP servers",
+  "meta": "KiCAD MCP Server and KiCad MCP Pro compared: how Claude or another AI agent edits schematics, places and routes PCBs and runs ERC and DRC checks in KiCad.",
+  "intro": "Both KiCad entries are community MCP servers. KiCAD MCP Server, for KiCad 9 and 10, sets up projects, edits schematics, places and routes PCBs, makes symbols and footprints and runs DRC and ERC. KiCad MCP Pro starts read-only for design review, with profiles for controlled edits, ERC and DRC, DFM checks and BOM analysis.",
+  "generated": [
+   "G1",
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude design a PCB in KiCad?",
+    "a": "Yes, with KiCAD MCP Server: the agent edits schematics, places and routes the PCB, makes symbols and footprints and runs DRC and ERC in KiCad 9 or 10. KiCad MCP Pro suits reviewing a design, since it is read-only by default."
+   }
+  ],
+  "more": [
+   "altium-easyeda-mcp",
+   "ltspice-virtuoso-mcp",
+   "freecad-mcp"
+  ],
+  "names": [
+   "KiCAD MCP Server",
+   "KiCad MCP Pro"
+  ]
+ },
+ {
+  "slug": "google-docs-libreoffice-mcp",
+  "label": "Google Docs and LibreOffice",
+  "part": "Office and documents / Google Docs and LibreOffice",
+  "app": "Google Docs or LibreOffice",
+  "title": "Google Docs, Sheets and LibreOffice MCP servers",
+  "h1": "MCP servers for Google Docs and LibreOffice",
+  "meta": "Google's remote MCP servers for Docs, Sheets and Slides, and Nelson MCP inside LibreOffice: how an AI agent reads and edits documents, sheets and decks.",
+  "intro": "Google publishes remote MCP servers for Docs, Sheets and Slides: the agent reads documents, spreadsheets and decks as structured data and edits them. For LibreOffice, the community Nelson MCP is an extension that runs an MCP server inside the suite, so the agent reads and edits the open Writer, Calc, Impress or Draw document.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Does Google Docs have an MCP server?",
+    "a": "Yes. Google publishes remote MCP servers for Docs, Sheets and Slides, documented on developers.google.com. The agent reads documents, spreadsheets and decks as structured data and edits them, so it can update a report or a sheet in place."
+   },
+   {
+    "q": "Is there an MCP server for LibreOffice?",
+    "a": "Yes: Nelson MCP, a community LibreOffice extension that runs an MCP server inside the suite. The agent reads and edits the open Writer, Calc, Impress or Draw document, so the work stays in the files you already use."
+   }
+  ],
+  "more": [
+   "excel-word-powerpoint-mcp",
+   "obsidian-zotero-anki-mcp"
+  ],
+  "names": [
+   "Google Workspace MCP servers",
+   "Nelson MCP"
+  ]
+ },
+ {
+  "slug": "freecad-mcp",
+  "label": "FreeCAD",
+  "part": "CAD, BIM and GIS / FreeCAD",
+  "app": "FreeCAD",
+  "title": "FreeCAD MCP servers for Claude and other agents",
+  "h1": "FreeCAD MCP servers",
+  "meta": "freecad-mcp and the FreeCAD Robust MCP Server, both community projects: how Claude builds parts, runs Python inside FreeCAD and sets up FEM analysis.",
+  "intro": "Both FreeCAD entries are community projects. freecad-mcp is an MCP server with a FreeCAD add-on workbench: the agent creates and edits parts, inspects documents, runs Python inside FreeCAD and sets up FEM analysis. The FreeCAD Robust MCP Server works through a bridge workbench in the GUI or headless, building primitives and PartDesign features and running booleans.",
+  "generated": [
+   "G1"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude design parts in FreeCAD?",
+    "a": "Yes. With freecad-mcp, Claude creates and edits parts, runs Python inside FreeCAD and sets up FEM analysis through an add-on workbench. The FreeCAD Robust MCP Server also builds PartDesign features and runs booleans, with or without the FreeCAD window."
+   },
+   {
+    "q": "Which FreeCAD MCP server works headless?",
+    "a": "The FreeCAD Robust MCP Server works in GUI or headless mode through its bridge workbench. freecad-mcp works through a FreeCAD add-on workbench, with the agent running Python inside the app."
+   }
+  ],
+  "more": [
+   "autocad-revit-fusion-inventor-mcp",
+   "onshape-solidworks-catia-nx-mcp",
+   "openscad-build123d-cadquery-mcp",
+   "kicad-mcp"
+  ],
+  "names": [
+   "freecad-mcp",
+   "FreeCAD Robust MCP Server"
+  ]
+ },
+ {
+  "slug": "excel-word-powerpoint-mcp",
+  "label": "Excel, Word and PowerPoint",
+  "part": "Office and documents / Word, Excel and PowerPoint",
+  "app": "Excel, Word or PowerPoint",
+  "title": "Excel, Word and PowerPoint MCP servers for agents",
+  "h1": "MCP servers for Excel, Word and PowerPoint",
+  "meta": "excel-mcp-server, ExcelMcp, word-mcp-live and ppt-mcp compared: edit .xlsx files without Excel, or drive the real Excel, Word and PowerPoint on your PC.",
+  "intro": "None of the four is from Microsoft: all are community servers. excel-mcp-server edits .xlsx workbooks with openpyxl and needs no Excel install, while ExcelMcp drives the real Excel on Windows through COM, including Power Query. word-mcp-live edits documents open in Word on Windows and macOS, and ppt-mcp builds slides in a running PowerPoint.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Is there an Excel MCP server that works without Excel?",
+    "a": "Yes. excel-mcp-server creates and edits .xlsx workbooks with openpyxl, so no Excel install is needed: the agent writes formulas and tables and builds charts. To drive the real Excel app on Windows, ExcelMcp works through COM and refreshes Power Query."
+   },
+   {
+    "q": "Can Claude edit a PowerPoint presentation?",
+    "a": "Yes. ppt-mcp controls a running PowerPoint over COM on Windows and Apple Events on macOS. The agent builds slides, shapes, tables and charts in the open presentation while you watch it in PowerPoint."
+   },
+   {
+    "q": "Can Claude edit a Word document with tracked changes?",
+    "a": "Yes. word-mcp-live edits documents open in Microsoft Word, through COM on Windows and JXA on macOS. The agent formats text and adds tracked changes and comments in the open document."
+   }
+  ],
+  "more": [
+   "google-docs-libreoffice-mcp",
+   "obsidian-zotero-anki-mcp",
+   "browser-mcp"
+  ],
+  "names": [
+   "excel-mcp-server",
+   "ExcelMcp",
+   "word-mcp-live",
+   "ppt-mcp"
+  ]
+ },
+ {
+  "slug": "photoshop-illustrator-indesign-mcp",
+  "label": "Photoshop, Illustrator and InDesign",
+  "part": "Design and 2D graphics / Photoshop, Illustrator and InDesign",
+  "app": "Photoshop, Illustrator or InDesign",
+  "title": "Photoshop, Illustrator and InDesign MCP servers",
+  "h1": "MCP servers for Photoshop, Illustrator and InDesign",
+  "meta": "Adobe's MCP server in Illustrator (Beta) and community servers for Photoshop, Illustrator and InDesign: what Claude Code, Cursor or Codex can do in each.",
+  "intro": "Adobe builds an MCP server into Illustrator (Beta): Claude Code, Cursor or Codex work on the active document with about 40 Illustrator tools. For Photoshop the list has a community server with 118 tools that drives the running app on macOS and Windows. Community servers also cover Illustrator, with prepress checks, and InDesign, through a UXP plugin.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Is there an MCP server for Photoshop?",
+    "a": "Yes, a community one. Photoshop MCP drives the running Photoshop on macOS and Windows through ExtendScript and a UXP bridge plugin, with 118 tools. This list has no Adobe-published Photoshop MCP server as of the last check shown above."
+   },
+   {
+    "q": "Does Illustrator have an official MCP server?",
+    "a": "Yes. Illustrator (Beta) has a built-in MCP server. Claude Code, Cursor or Codex work on the active document with about 40 Illustrator tools. Adobe's help page, linked in the table, explains how to connect it."
+   },
+   {
+    "q": "Can Claude edit an InDesign document?",
+    "a": "Yes, with adobe-indesign-mcp, a community MCP server with a UXP plugin and macOS JXA and Windows COM bridges. The agent creates and edits documents, pages, text frames and styles in the running InDesign."
+   }
+  ],
+  "more": [
+   "gimp-inkscape-krita-aseprite-mcp",
+   "canva-mcp",
+   "figma-mcp",
+   "premiere-pro-after-effects-mcp"
+  ],
+  "names": [
+   "Illustrator (Beta) MCP server",
+   "Photoshop MCP",
+   "Illustrator MCP Server",
+   "adobe-indesign-mcp"
+  ]
+ },
+ {
+  "slug": "comfyui-mcp",
+  "label": "ComfyUI",
+  "part": "Design and 2D graphics / ComfyUI",
+  "app": "ComfyUI",
+  "title": "ComfyUI MCP servers: Comfy MCP and comfyui-mcp",
+  "h1": "ComfyUI MCP servers",
+  "meta": "Comfy's official local MCP server built on comfy-cli and the community comfyui-mcp: how an AI agent runs, edits and validates ComfyUI workflows and models.",
+  "intro": "Comfy publishes an official local MCP server, Comfy MCP, built on comfy-cli: the agent runs and validates ComfyUI workflows and searches installed nodes, models and templates. The community comfyui-mcp adds a sidebar agent inside ComfyUI that builds and edits the live node graph, runs image, video and audio workflows and installs models.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Is there an official ComfyUI MCP server?",
+    "a": "Yes. Comfy MCP from Comfy-Org is a local MCP server built on comfy-cli. The agent runs and validates ComfyUI workflows and searches installed nodes, models and templates. Comfy documents it at docs.comfy.org."
+   },
+   {
+    "q": "Can Claude Code build ComfyUI workflows?",
+    "a": "Yes. With comfyui-mcp, the agent builds and edits the live node graph and runs image, video and audio workflows. With Comfy MCP it runs and validates workflows and searches nodes and models. Both connect to Claude Code as MCP servers."
+   }
+  ],
+  "more": [
+   "blender-mcp",
+   "photoshop-illustrator-indesign-mcp",
+   "gimp-inkscape-krita-aseprite-mcp"
+  ],
+  "names": [
+   "Comfy MCP",
+   "comfyui-mcp"
+  ]
+ },
+ {
+  "slug": "ableton-mcp",
+  "label": "Ableton Live",
+  "part": "Audio and music / Ableton Live",
+  "app": "Ableton Live",
+  "title": "Ableton Live MCP servers: ableton-mcp and LivePilot",
+  "h1": "Ableton Live MCP servers",
+  "meta": "ableton-mcp and LivePilot, two community MCP servers with Remote Scripts for Ableton Live: how Claude creates tracks, writes clips and edits arrangements.",
+  "intro": "Both Ableton entries are community MCP servers that use a Live Remote Script. ableton-mcp creates MIDI and audio tracks, writes clips and notes and loads instruments and effects from Live's browser. LivePilot, for Ableton Live 12, edits notes, arrangements, instruments, effects and routing and can capture audio. Servers for other DAWs and music tools are linked below.",
+  "generated": [
+   "G1",
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude make music in Ableton Live?",
+    "a": "Yes. With ableton-mcp, Claude creates MIDI and audio tracks, writes clips and notes and loads instruments and effects in a running Live. LivePilot, for Live 12, also edits arrangements and routing and can capture audio."
+   }
+  ],
+  "more": [
+   "reaper-fl-studio-logic-pro-mcp",
+   "max-msp-supercollider-strudel-mcp",
+   "musescore-audacity-mcp"
+  ],
+  "names": [
+   "ableton-mcp",
+   "LivePilot"
+  ]
+ },
+ {
+  "slug": "rhino-grasshopper-mcp",
+  "label": "Rhino and Grasshopper",
+  "part": "3D / Rhino and Grasshopper",
+  "app": "Rhino or Grasshopper",
+  "title": "Rhino and Grasshopper MCP servers",
+  "h1": "MCP servers for Rhino and Grasshopper",
+  "meta": "McNeel's RhinoAI MCP plugin and router and the community RhinoMCP for Rhino 8: how Claude, Codex or Copilot model geometry and wire Grasshopper components.",
+  "intro": "McNeel, Rhino's maker, publishes RhinoAI, an MCP plugin and router: Claude, Codex, Copilot, Gemini CLI or local models list and create objects and run Rhino commands, Python or C#. The community RhinoMCP, a Rhino 8 plugin, models and reads geometry, captures the viewport and wires Grasshopper components and sliders.",
+  "generated": [
+   "G1",
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude use Grasshopper?",
+    "a": "Yes, with RhinoMCP, a community MCP server and Rhino 8 plugin. In the running Rhino, the agent wires Grasshopper components and sliders, models and reads geometry and captures the viewport."
+   }
+  ],
+  "more": [
+   "autocad-revit-fusion-inventor-mcp",
+   "sketchup-spline-mcp",
+   "blender-mcp"
+  ],
+  "names": [
+   "RhinoAI (Rhino MCP Platform)",
+   "RhinoMCP"
+  ]
+ },
+ {
+  "slug": "onshape-solidworks-catia-nx-mcp",
+  "label": "Onshape, SolidWorks, CATIA and Siemens NX",
+  "part": "CAD, BIM and GIS / Onshape, SolidWorks, CATIA and Siemens NX",
+  "app": "Onshape, SolidWorks, CATIA or NX",
+  "title": "Onshape, SolidWorks, CATIA and NX MCP servers",
+  "h1": "MCP servers for Onshape, SolidWorks, CATIA and Siemens NX",
+  "meta": "Onshape's early-access MCP servers and community tools for SolidWorks, CATIA V5 and Siemens NX: how an AI agent builds parts, assemblies and drawings.",
+  "intro": "Onshape publishes its own MCP servers in early access: with FeatureScript MCP the agent writes, runs and debugs custom features inside a Part Studio. For SolidWorks the list has three community tools on Windows: an agent skill with an MCP toolkit, SolidworksMCP-python over the COM API, and CAD Agent Hub, which also covers CATIA V5, Siemens NX and EPLAN.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Is there a SolidWorks MCP server?",
+    "a": "Yes, community ones on Windows. SolidworksMCP-python works over the SolidWorks COM API to build parts, sketches, features, assemblies and drawings. The SolidWorks Automation Skill and CAD Agent Hub also build native parts and assemblies through COM."
+   },
+   {
+    "q": "Does Onshape have an MCP server?",
+    "a": "Yes. Onshape Labs publishes early-access MCP servers. With FeatureScript MCP, the agent writes, runs and debugs FeatureScript custom features inside a Part Studio. Details are at onshape.com/en/features/mcp-servers, linked in the table."
+   }
+  ],
+  "more": [
+   "autocad-revit-fusion-inventor-mcp",
+   "freecad-mcp",
+   "openscad-build123d-cadquery-mcp"
+  ],
+  "names": [
+   "Onshape Labs MCP Servers",
+   "SolidWorks Automation Skill",
+   "CAD Agent Hub",
+   "SolidworksMCP-python"
+  ]
+ },
+ {
+  "slug": "gimp-inkscape-krita-aseprite-mcp",
+  "label": "GIMP, Inkscape, Krita and Aseprite",
+  "part": "Design and 2D graphics / GIMP, Inkscape, Krita and Aseprite",
+  "app": "GIMP, Inkscape, Krita or Aseprite",
+  "title": "GIMP, Inkscape, Krita and Aseprite MCP servers",
+  "h1": "MCP servers for GIMP, Inkscape, Krita and Aseprite",
+  "meta": "Community MCP servers for GIMP 3, Inkscape, Krita and Aseprite: how an AI agent edits images, draws paths, paints and animates sprites in open-source apps.",
+  "intro": "All four are community MCP servers for open-source graphics apps. GIMP MCP is a GIMP 3 plug-in with about 80 commands for the open image. Inkscape MCP works live over D-Bus or headless through the command line. KritaPilot paints in the open Krita document with 98 tools, and Aseprite MCP Tools has 145 tools for sprites, layers and animation.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "photoshop-illustrator-indesign-mcp",
+   "canva-mcp",
+   "figma-mcp"
+  ],
+  "names": [
+   "Aseprite MCP Tools",
+   "GIMP MCP",
+   "Inkscape MCP",
+   "KritaPilot"
+  ]
+ },
+ {
+  "slug": "rive-lottie-mcp",
+  "label": "Rive and Lottie",
+  "part": "Design and 2D graphics / Rive and Lottie",
+  "app": "Rive or Lottie",
+  "title": "Rive and Lottie MCP servers for animation",
+  "h1": "MCP servers for Rive and Lottie",
+  "meta": "The Rive editor's built-in MCP server and LottieFiles' hosted Creator MCP: how an AI agent builds animations, state machines and Lottie files.",
+  "intro": "Both animation tools publish their own MCP servers. The Rive desktop editor has one built in: the agent creates artboards, shapes and layouts and edits state machines, keyframes and data binding. LottieFiles hosts Creator MCP for Lottie Creator, where the agent builds animation scenes with layers, keyframes and easing, previews frames and exports Lottie.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "figma-mcp",
+   "excalidraw-miro-drawio-mcp",
+   "penpot-sketch-framer-webflow-mcp"
+  ],
+  "names": [
+   "Rive MCP Integration",
+   "Creator MCP"
+  ]
+ },
+ {
+  "slug": "premiere-pro-after-effects-mcp",
+  "label": "Premiere Pro and After Effects",
+  "part": "Video, motion and streaming / Premiere Pro and After Effects",
+  "app": "Premiere Pro or After Effects",
+  "title": "Premiere Pro and After Effects MCP servers",
+  "h1": "MCP servers for Premiere Pro and After Effects",
+  "meta": "MCP Bridge for Adobe Premiere Pro and mcp-aftereffects, two community servers: how an AI agent edits sequences, clips, layers and keyframes in Adobe apps.",
+  "intro": "Both entries are community MCP servers. MCP Bridge for Adobe Premiere Pro works through a CEP panel: the agent searches a large tool catalog to edit sequences, razor and arrange clips and add effects. mcp-aftereffects runs scripts in a live After Effects on Windows and macOS to inspect projects and comps and edit layers, keyframes and effects.",
+  "generated": [
+   "G1",
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude work in After Effects?",
+    "a": "Yes, with mcp-aftereffects, a community MCP server that runs scripts in a live After Effects on Windows and macOS. The agent inspects projects and compositions and edits layers, keyframes and effects."
+   }
+  ],
+  "more": [
+   "davinci-resolve-mcp",
+   "final-cut-pro-mcp",
+   "photoshop-illustrator-indesign-mcp"
+  ],
+  "names": [
+   "MCP Bridge for Adobe Premiere Pro",
+   "mcp-aftereffects"
+  ]
+ },
+ {
+  "slug": "minecraft-mcp",
+  "label": "Minecraft and voxel tools",
+  "part": "Minecraft and voxel worlds",
+  "app": "Minecraft",
+  "title": "Minecraft MCP servers and agent bots, compared",
+  "h1": "Minecraft MCP servers and voxel tools for agents",
+  "meta": "MCreator's built-in MCP server, Mindcraft, Minecraft Console Client, Blockbench MCP, MCP Fabric and more: ways an AI agent plays, builds or mods Minecraft.",
+  "intro": "MCreator, the Minecraft mod maker, has an MCP server built in since 2026.3: an agent edits mod elements, procedures and textures. Community entries cover playing and building: Mindcraft bots play Minecraft Java, Minecraft Console Client and MCP Fabric let an agent move and build in a live world, and Blockbench MCP models and animates. Bedrock support and voxel editors follow.",
+  "generated": [],
+  "faq": [
+   {
+    "q": "Can Claude play Minecraft?",
+    "a": "Yes, through a bot or client that exposes the game to an agent. Mindcraft runs LLM agents that chat, gather, craft and build in Minecraft Java, and the Minecraft Console Client's MCP Server chat bot lets an agent read chat, path-find, dig and place blocks in a live session."
+   },
+   {
+    "q": "Can an AI agent build in Minecraft Bedrock?",
+    "a": "Yes, with minecraft-bedrock-education-mcp. Minecraft Education or Bedrock connects to the server over WebSocket, and the agent places whole builds in one call instead of placing them block by block, so large structures go in quickly."
+   },
+   {
+    "q": "Is there an official Minecraft MCP server?",
+    "a": "Not from Mojang on this list. MCreator, the Minecraft mod and add-on maker, has its own MCP server built in since 2026.3, so an agent edits mod elements, Blockly procedures and textures in the open workspace."
+   }
+  ],
+  "more": [
+   "roblox-studio-mcp",
+   "unity-mcp",
+   "godot-mcp",
+   "game-development-mcp"
+  ],
+  "names": [
+   "MCreator",
+   "Mindcraft",
+   "Minecraft Console Client",
+   "Blockbench MCP",
+   "MCP Fabric",
+   "Froxel",
+   "minecraft-bedrock-education-mcp",
+   "voxyard"
+  ]
+ },
+ {
+  "slug": "qgis-arcgis-mcp",
+  "label": "QGIS and ArcGIS Pro",
+  "part": "CAD, BIM and GIS / QGIS and ArcGIS Pro",
+  "app": "QGIS or ArcGIS",
+  "title": "QGIS and ArcGIS Pro MCP servers",
+  "h1": "MCP servers for QGIS and ArcGIS Pro",
+  "meta": "QGIS MCP and ArcGIS Pro MCP, two community servers: how an AI agent manages layers, edits features, runs geoprocessing and builds print layouts and maps.",
+  "intro": "Both GIS entries are community projects. QGIS MCP is a QGIS plugin plus MCP server: the agent manages layers, edits features, runs processing algorithms, styles layers and builds print layouts and atlases. ArcGIS Pro MCP is an add-in that hosts an MCP server inside Pro and works on the open project's layers, attributes, symbology and layouts.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "autocad-revit-fusion-inventor-mcp",
+   "archicad-tekla-mcp"
+  ],
+  "names": [
+   "QGIS MCP",
+   "ArcGIS Pro MCP"
+  ]
+ },
+ {
+  "slug": "reaper-fl-studio-logic-pro-mcp",
+  "label": "REAPER, FL Studio, Logic Pro and other DAWs",
+  "part": "Audio and music / REAPER, FL Studio, Logic Pro and other DAWs",
+  "app": "REAPER, FL Studio or Logic Pro",
+  "title": "FL Studio, Logic Pro and REAPER MCP servers",
+  "h1": "MCP servers for REAPER, FL Studio, Logic Pro and other DAWs",
+  "meta": "Community MCP servers for FL Studio, Logic Pro and REAPER: how Claude and other AI agents write melodies, drive transport and tracks, add effects and mix.",
+  "intro": "The DAW entries are community projects. FL Studio MCP Server uses an FL Studio MIDI controller script and a Piano Roll script to control transport and write melodies. Logic Pro MCP drives Logic on macOS through Accessibility, Apple Events and virtual MIDI. reaper-mcp drives a running REAPER through the reapy API to manage tracks, write MIDI, add effects and mix.",
+  "generated": [
+   "G1",
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Can Claude use FL Studio?",
+    "a": "Yes, with FL Studio MCP Server, a community project that adds an FL Studio MIDI controller script and a Piano Roll script. The agent controls transport and writes melodies into the Piano Roll of the running FL Studio."
+   }
+  ],
+  "more": [
+   "ableton-mcp",
+   "max-msp-supercollider-strudel-mcp",
+   "musescore-audacity-mcp"
+  ],
+  "names": [
+   "FL Studio MCP Server",
+   "Logic Pro MCP",
+   "reaper-mcp",
+   "earful"
+  ]
+ },
+ {
+  "slug": "sketchup-spline-mcp",
+  "label": "SketchUp and Spline",
+  "part": "3D / SketchUp and Spline",
+  "app": "SketchUp or Spline",
+  "title": "SketchUp and Spline MCP servers",
+  "h1": "MCP servers for SketchUp and Spline",
+  "meta": "Trimble's SketchUp Connector for Claude, Spline's MCP server and the community sketchup-mcp2: how an AI agent builds 3D models, scenes and components.",
+  "intro": "Trimble offers a hosted SketchUp Connector for Claude: Claude builds models from shapes and curved surfaces and organizes groups and components. Spline's MCP server, hosted or built into the Spline desktop app, creates and edits 3D scenes. The community sketchup-mcp2, a SketchUp Ruby extension with token auth, creates and transforms components and runs booleans.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "rhino-grasshopper-mcp",
+   "blender-mcp",
+   "threejs-gaussian-splat-mcp"
+  ],
+  "names": [
+   "SketchUp Connector for Claude",
+   "Spline MCP Server",
+   "sketchup-mcp2"
+  ]
+ },
+ {
+  "slug": "openscad-build123d-cadquery-mcp",
+  "label": "OpenSCAD, build123d and CadQuery",
+  "part": "CAD, BIM and GIS / OpenSCAD, build123d and CadQuery",
+  "app": "OpenSCAD, build123d or CadQuery",
+  "title": "OpenSCAD, build123d and CadQuery MCP servers",
+  "h1": "MCP servers for code-CAD: OpenSCAD, build123d and CadQuery",
+  "meta": "agentcad, build123d-mcp and openscad-mcp: community MCP servers that let an AI agent write code-CAD, render previews, measure geometry and export STEP.",
+  "intro": "In code-CAD the model is a script, which an agent can write and rerun. agentcad, a CLI and MCP server, runs build123d or CadQuery scripts, exports STEP and meshes and renders PNGs. build123d-mcp builds a model step by step, renders previews and measures geometry. openscad-mcp wraps the OpenSCAD renderer, measures geometry and checks assemblies for interference.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "freecad-mcp",
+   "onshape-solidworks-catia-nx-mcp",
+   "autocad-revit-fusion-inventor-mcp"
+  ],
+  "names": [
+   "agentcad",
+   "build123d-mcp",
+   "openscad-mcp"
+  ]
+ },
+ {
+  "slug": "maya-3ds-max-cinema-4d-mcp",
+  "label": "Maya, 3ds Max and Cinema 4D",
+  "part": "3D / Maya, 3ds Max and Cinema 4D",
+  "app": "Maya, 3ds Max or Cinema 4D",
+  "title": "Maya, 3ds Max and Cinema 4D MCP servers",
+  "h1": "MCP servers for Maya, 3ds Max and Cinema 4D",
+  "meta": "Autodesk's MCP tech previews in Maya and 3ds Max 2027.3, Maxon's server in Cinema 4D 2026.4 and the community 3dsmax-mcp: what an AI agent can do in each.",
+  "intro": "All three apps now ship an MCP server from their maker. Autodesk built tech previews into Maya 2027.3 and 3ds Max 2027.3: an external client reads the open scene and proposes MEL or MAXScript. Maxon's server in Cinema 4D 2026.4 and later creates objects and sets parameters. The community 3dsmax-mcp writes Python against an mx API.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "blender-mcp",
+   "houdini-substance-mcp",
+   "rhino-grasshopper-mcp"
+  ],
+  "names": [
+   "Maya MCP server (Tech Preview)",
+   "3ds Max MCP server (Tech Preview)",
+   "Cinema 4D MCP Server",
+   "3dsmax-mcp"
+  ]
+ },
+ {
+  "slug": "desktop-automation-mcp",
+  "label": "Any app on macOS, Windows, Linux and mobile",
+  "part": "Operating systems and any app",
+  "app": "desktop automation",
+  "title": "MCP servers that drive any desktop or mobile app",
+  "h1": "MCP servers for any app on macOS, Windows, Linux and mobile",
+  "meta": "Cua Driver, agent-desktop, Windows-MCP, Mobile MCP, Peekaboo and computer-use-linux: how an AI agent clicks, types and reads any app through accessibility.",
+  "intro": "When an app has no MCP server of its own, these tools let an agent use it like a person does, mostly through the system's accessibility tree. Cua Driver works on macOS, Windows and Linux in the background, Windows-MCP reads Windows UI Automation, Peekaboo covers any Mac app, computer-use-linux handles Wayland and X11, and Mobile MCP drives iOS and Android apps.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "browser-mcp",
+   "excel-word-powerpoint-mcp"
+  ],
+  "names": [
+   "Cua Driver",
+   "agent-desktop",
+   "Windows-MCP",
+   "Mobile MCP",
+   "Peekaboo",
+   "computer-use-linux"
+  ]
+ },
+ {
+  "slug": "houdini-substance-mcp",
+  "label": "Houdini and Substance 3D",
+  "part": "3D / Houdini and Substance 3D",
+  "app": "Houdini or Substance 3D",
+  "title": "Houdini and Substance 3D Painter MCP servers",
+  "h1": "MCP servers for Houdini and Substance 3D",
+  "meta": "fxhoudinimcp for SideFX Houdini and Substance Painter MCP: community servers that let an AI agent build node networks, write VEX and set up texture layers.",
+  "intro": "Both entries are community MCP servers. fxhoudinimcp works through Houdini's Python API: the agent builds node networks, writes VEX and sets up Pyro, RBD, FLIP and Vellum simulations. Substance Painter MCP connects over Painter's remote scripting port: the agent inspects texture sets and layer stacks and builds fill and mask layers.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "blender-mcp",
+   "maya-3ds-max-cinema-4d-mcp"
+  ],
+  "names": [
+   "fxhoudinimcp",
+   "Substance Painter MCP"
+  ]
+ },
+ {
+  "slug": "threejs-gaussian-splat-mcp",
+  "label": "Three.js and Gaussian splats",
+  "part": "3D / Three.js and Gaussian splats",
+  "app": "Three.js or Gaussian splat",
+  "title": "Three.js and Gaussian splat MCP servers",
+  "h1": "MCP servers for Three.js and Gaussian splats",
+  "meta": "SuperSplat's WebMCP tools, LichtFeld Studio's MCP server and threejs-devtools-mcp: how an AI agent edits splats and inspects running Three.js scenes.",
+  "intro": "Two Gaussian splatting tools ship agent access from their makers. PlayCanvas's browser splat editor SuperSplat registers 32 WebMCP tools in the open tab, and LichtFeld Studio has a built-in MCP server that loads datasets and runs training. The community threejs-devtools-mcp attaches to a running Three.js or React Three Fiber page to inspect and edit objects.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "blender-mcp",
+   "bevy-cocos-defold-playcanvas-mcp"
+  ],
+  "names": [
+   "SuperSplat",
+   "LichtFeld Studio",
+   "threejs-devtools-mcp"
+  ]
+ },
+ {
+  "slug": "bevy-cocos-defold-playcanvas-mcp",
+  "label": "Bevy, Cocos, Defold, PlayCanvas and more",
+  "part": "Game engines / Bevy, Cocos, Defold, PlayCanvas and more",
+  "app": "Bevy, Cocos, Defold or PlayCanvas",
+  "title": "Bevy, Cocos, Defold and PlayCanvas MCP servers",
+  "h1": "MCP servers for Bevy, Cocos, Defold, PlayCanvas and more",
+  "meta": "PlayCanvas's Editor MCP server, Defold's Automation Bridge and community servers for Cocos Creator, Bevy, RPG Maker MZ and GameMaker, with what each does.",
+  "intro": "Two engine makers publish agent access: PlayCanvas's MCP server connects from a button in the browser Editor, and Defold's debug-only Automation Bridge lets an agent drive a running game. Community servers cover Cocos Creator 3.8 and later, Bevy through the Bevy Remote Protocol, RPG Maker MZ project data and GameMaker projects.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "unity-mcp",
+   "godot-mcp",
+   "game-development-mcp"
+  ],
+  "names": [
+   "PlayCanvas Editor MCP Server",
+   "Automation Bridge Extension",
+   "Cocos MCP (cocos-mcp-server)",
+   "bevy_brp_mcp",
+   "RPG Maker MZ MCP Server",
+   "GameMaker MCP Server",
+   "Playset"
+  ]
+ },
+ {
+  "slug": "max-msp-supercollider-strudel-mcp",
+  "label": "Max/MSP, SuperCollider and Strudel",
+  "part": "Audio and music / Max/MSP, SuperCollider and Strudel",
+  "app": "Max/MSP, SuperCollider or Strudel",
+  "title": "Max/MSP, SuperCollider and Strudel MCP servers",
+  "h1": "MCP servers for Max/MSP, SuperCollider and Strudel",
+  "meta": "live-coding-music-mcp for Strudel, maxmsp-mcp and Claude Collider for SuperCollider: community MCP servers for building patches and live-coding music.",
+  "intro": "All three are community MCP servers for music programming. live-coding-music-mcp drives Strudel.cc in a real browser through Playwright, writing and editing patterns. maxmsp-mcp, with a Max JavaScript bridge, reads, explains and builds Max patches. Claude Collider boots SuperCollider and runs the code the agent writes in real time, with built-in synths and effects.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "ableton-mcp",
+   "reaper-fl-studio-logic-pro-mcp"
+  ],
+  "names": [
+   "live-coding-music-mcp",
+   "maxmsp-mcp",
+   "Claude Collider"
+  ]
+ },
+ {
+  "slug": "musescore-audacity-mcp",
+  "label": "MuseScore and Audacity",
+  "part": "Audio and music / MuseScore and Audacity",
+  "app": "MuseScore or Audacity",
+  "title": "MuseScore and Audacity MCP servers",
+  "h1": "MCP servers for MuseScore and Audacity",
+  "meta": "MuseScore MCP Server and AudacityMCP, two community servers: how an AI agent composes and edits scores in MuseScore 4 and cleans up and masters audio.",
+  "intro": "Both entries are community MCP servers. MuseScore MCP Server works with a MuseScore 4 WebSocket plugin: the agent composes and edits notes and lyrics, reads large scores in chunks and adds repeats. AudacityMCP drives Audacity through its mod-script-pipe named pipe: the agent edits, cleans up and masters audio and applies effects.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "ableton-mcp",
+   "reaper-fl-studio-logic-pro-mcp"
+  ],
+  "names": [
+   "MuseScore MCP Server",
+   "AudacityMCP"
+  ]
+ },
+ {
+  "slug": "final-cut-pro-mcp",
+  "label": "Final Cut Pro",
+  "part": "Video, motion and streaming / Final Cut Pro",
+  "app": "Final Cut Pro",
+  "title": "Final Cut Pro MCP servers: SpliceKit and fcp-mcp-server",
+  "h1": "Final Cut Pro MCP servers",
+  "meta": "SpliceKit and fcp-mcp-server, two ways for an AI agent to edit in Final Cut Pro: a dylib loaded into the app, or FCPXML read and written without a plugin.",
+  "intro": "Both entries are community projects that take different routes. SpliceKit is a dylib loaded into Final Cut Pro with an MCP server: the agent reads the timeline, blades, retimes, color-corrects, applies effects and renders. fcp-mcp-server reads and writes FCPXML without a plugin: the agent exports the open project, cuts silences and adds markers and roles.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "davinci-resolve-mcp",
+   "premiere-pro-after-effects-mcp"
+  ],
+  "names": [
+   "SpliceKit",
+   "fcp-mcp-server"
+  ]
+ },
+ {
+  "slug": "capcut-mcp",
+  "label": "CapCut and JianYing",
+  "part": "Video, motion and streaming / CapCut and JianYing",
+  "app": "CapCut or JianYing",
+  "title": "CapCut and JianYing MCP servers and agent CLIs",
+  "h1": "CapCut and JianYing tools for AI agents",
+  "meta": "VectCutAPI and capcut-cli: an MCP server and a CLI that let an AI agent build and edit CapCut and JianYing drafts, with subtitles, timing and effects.",
+  "intro": "Both entries are community projects that work on CapCut and JianYing drafts. VectCutAPI is a local HTTP API and MCP server that builds draft projects: the agent adds video, audio, images, text, subtitles and effects. capcut-cli is a zero-dependency CLI built for LLM agents that edits drafts on disk: subtitles, timing, speed, volume and templates.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "davinci-resolve-mcp",
+   "kdenlive-shotcut-obs-mcp"
+  ],
+  "names": [
+   "VectCutAPI",
+   "capcut-cli"
+  ]
+ },
+ {
+  "slug": "kdenlive-shotcut-obs-mcp",
+  "label": "Kdenlive, Shotcut and OBS",
+  "part": "Video, motion and streaming / Kdenlive, Shotcut and OBS",
+  "app": "Kdenlive, Shotcut or OBS",
+  "title": "Kdenlive, Shotcut and OBS MCP servers",
+  "h1": "MCP servers for Kdenlive, Shotcut and OBS",
+  "meta": "mcp-kdenlive, Shotcut MCP and agentic-obs: community MCP servers that let an AI agent build timelines in open-source editors and control OBS Studio scenes.",
+  "intro": "All three are community MCP servers for open-source video tools. mcp-kdenlive drives a running Kdenlive over D-Bus, using the author's patched build, to import media and build timelines. Shotcut MCP creates, edits and renders Shotcut .mlt projects that stay editable. agentic-obs switches and creates OBS Studio scenes and starts recording or streaming over obs-websocket.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "davinci-resolve-mcp",
+   "capcut-mcp"
+  ],
+  "names": [
+   "mcp-kdenlive",
+   "agentic-obs",
+   "Shotcut MCP"
+  ]
+ },
+ {
+  "slug": "touchdesigner-mcp",
+  "label": "TouchDesigner",
+  "part": "Video, motion and streaming / TouchDesigner",
+  "app": "TouchDesigner",
+  "title": "TouchDesigner MCP servers: TDMCP and community",
+  "h1": "TouchDesigner MCP servers",
+  "meta": "TouchDesigner's own TDMCP component, in beta, and the community TouchDesigner MCP: how an AI agent creates and wires operators and sets parameters.",
+  "intro": "TouchDesigner publishes its own MCP server component, TDMCP, in beta: dropped into a project, it lets the agent create and wire operators, set parameters and write DAT content. The community TouchDesigner MCP talks to TouchDesigner through a WebServer DAT, creating, editing and deleting nodes and querying the project structure and node properties.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "davinci-resolve-mcp",
+   "max-msp-supercollider-strudel-mcp"
+  ],
+  "names": [
+   "TDMCP",
+   "TouchDesigner MCP"
+  ]
+ },
+ {
+  "slug": "archicad-tekla-mcp",
+  "label": "Archicad and Tekla Structures",
+  "part": "CAD, BIM and GIS / Archicad and Tekla",
+  "app": "Archicad or Tekla",
+  "title": "Archicad and Tekla Structures MCP servers",
+  "h1": "MCP servers for Archicad and Tekla Structures",
+  "meta": "Graphisoft's beta MCP server in Archicad 30, the community Tapir MCP server and Tekla MCP Server: how an AI agent queries and edits BIM model elements.",
+  "intro": "Graphisoft ships a beta MCP server in Archicad 30 on the Collaborate and Max plans: Claude Desktop, Cursor and other local clients query and batch-edit elements. The community Archicad Tapir MCP Server works over the Tapir add-on and the Archicad JSON API, and Tekla MCP Server selects model objects and inserts components in Tekla Structures.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "autocad-revit-fusion-inventor-mcp",
+   "qgis-arcgis-mcp"
+  ],
+  "names": [
+   "Public Archicad MCP Server",
+   "Archicad Tapir MCP Server",
+   "Tekla MCP Server"
+  ]
+ },
+ {
+  "slug": "altium-easyeda-mcp",
+  "label": "Altium Designer and EasyEDA",
+  "part": "Electronics / Altium and EasyEDA",
+  "app": "Altium or EasyEDA",
+  "title": "Altium Designer and EasyEDA MCP servers",
+  "h1": "MCP servers for Altium Designer and EasyEDA",
+  "meta": "Altium's own MCP extension, EasyEDA's official agent skill and two community tools: how an AI agent reads nets, runs ERC, draws schematics and routes PCBs.",
+  "intro": "Both makers publish agent access. Altium's MCP extension for Altium Designer reads components, nets and connectivity of the open design and runs ERC. EasyEDA's own agent skill lets Claude Code and other agents call the EasyEDA Pro API through a WebSocket bridge. Community tools add schematic drawing, placement and routing in EasyEDA Pro and Altium.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "kicad-mcp",
+   "ltspice-virtuoso-mcp"
+  ],
+  "names": [
+   "EasyEDA API Skill",
+   "Altium Designer MCP Server",
+   "easyeda-agent",
+   "eda-agent"
+  ]
+ },
+ {
+  "slug": "ltspice-virtuoso-mcp",
+  "label": "Circuit simulation and chip design",
+  "part": "Electronics / Circuit simulation and chip design",
+  "app": "circuit simulation",
+  "title": "LTspice, ngspice and Cadence Virtuoso MCP servers",
+  "h1": "MCP servers for circuit simulation and chip design",
+  "meta": "ltspice-mcp for LTspice and ngspice, and virtuoso-bridge-lite for Cadence Virtuoso and Spectre: how an AI agent runs simulations, sweeps and SKILL code.",
+  "intro": "Both entries are community projects. ltspice-mcp runs LTspice and ngspice simulations, sweeps, corners and Monte Carlo, and measures gain, phase margin and noise. virtuoso-bridge-lite lets agents drive Cadence Virtuoso and Spectre locally or over SSH through Python, SKILL, a CLI or MCP, running SKILL in the live session.",
+  "generated": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "faq": [],
+  "more": [
+   "kicad-mcp",
+   "altium-easyeda-mcp"
+  ],
+  "names": [
+   "virtuoso-bridge-lite",
+   "ltspice-mcp"
+  ]
+ },
+ {
+  "slug": "game-development-mcp",
+  "label": "Game development",
+  "part": [
+   "Game engines",
+   "Minecraft and voxel worlds"
+  ],
+  "app": "game engine",
+  "title": "MCP servers for game development: Unity, Unreal, Godot",
+  "h1": "MCP servers for game development",
+  "meta": "Every game engine MCP server on the list in one table: Unity, Unreal Engine, Godot, Roblox Studio, Bevy, Cocos, Defold, PlayCanvas, GameMaker and more.",
+  "intro": "This page puts every game engine entry from the list in one table: {n:Game engines} servers for Unity, Unreal Engine, Godot, Roblox Studio, Bevy, Cocos, Defold, PlayCanvas, RPG Maker MZ and GameMaker, then the Minecraft and voxel entries. Five come from the engine's own maker: Unity, Epic, Roblox, PlayCanvas and Defold. Each engine also has its own page.",
+  "generated": [
+   "G2"
+  ],
+  "faq": [
+   {
+    "q": "Which game engines have an official MCP server?",
+    "a": "On this list: Unity (the Unity CLI with the Pipeline package), Unreal Engine (built into Unreal Editor since 5.8, experimental), Roblox Studio (built in), PlayCanvas (connected from the browser Editor) and Defold (a debug-only Automation Bridge). The Godot entries are community projects."
+   },
+   {
+    "q": "Can Claude Code make a game in a real engine?",
+    "a": "Claude Code can work inside a real engine through these servers: it creates scenes and objects, edits scripts and runs tests in Unity, Unreal, Godot or Roblox Studio while the editor is open. What it can do depends on the tools each server exposes, listed in the table."
+   }
+  ],
+  "more": [
+   "unity-mcp",
+   "unreal-engine-mcp",
+   "godot-mcp",
+   "roblox-studio-mcp",
+   "bevy-cocos-defold-playcanvas-mcp",
+   "minecraft-mcp"
+  ],
+  "names": [
+   "Unity CLI and Unity Pipeline",
+   "MCP for Unity",
+   "AI Game Developer (Unity-MCP)",
+   "Unreal MCP",
+   "EngineWire",
+   "UE-MCP",
+   "Godot AI",
+   "Godot MCP Native",
+   "Ledge",
+   "Roblox Studio MCP server",
+   "Roblox Studio MCP",
+   "PlayCanvas Editor MCP Server",
+   "Automation Bridge Extension",
+   "Cocos MCP (cocos-mcp-server)",
+   "bevy_brp_mcp",
+   "RPG Maker MZ MCP Server",
+   "GameMaker MCP Server",
+   "Playset",
+   "MCreator",
+   "Mindcraft",
+   "Minecraft Console Client",
+   "Blockbench MCP",
+   "MCP Fabric",
+   "Froxel",
+   "minecraft-bedrock-education-mcp",
+   "voxyard"
+  ]
+ }
+]

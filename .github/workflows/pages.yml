@@ -28,8 +28,27 @@ jobs:
         with:
           python-version: "3.12"
       - run: python site/build.py _site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Tell IndexNow which pages changed
+        env:
+          SITE: https://mikamika06.github.io/awesome-app-mcp/
+          KEYLOC: https://mikamika06.github.io/7e953ce97fdab08c79a721693f1058dd.txt
+          KEY: 7e953ce97fdab08c79a721693f1058dd
+        run: |
+          curl -fsS "$KEYLOC" | grep -qx "$KEY" || { echo "::warning::IndexNow key file not served"; exit 0; }
+          urls=$(curl -fsS "${SITE}sitemap.xml" | grep -o '<loc>[^<]*' | cut -c6-)
+          printf '%s\n' "$urls" | python3 -c 'import json,sys,os; u=[l.strip() for l in sys.stdin if l.strip()]; print(json.dumps({"host":"mikamika06.github.io","key":os.environ["KEY"],"keyLocation":os.environ["KEYLOC"],"urlList":u}))' > body.json
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data-binary @body.json)
+          echo "IndexNow answered $code"
+          case "$code" in 200|202) ;; *) echo "::warning::IndexNow returned $code" ;; esac
