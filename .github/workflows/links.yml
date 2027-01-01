@@ -30,9 +30,9 @@ jobs:
             --no-progress
             --max-retries 3
             --accept 200,206,429
-            --exclude "^https://mikamika06\.github\.io/awesome-app-mcp"
+            --exclude "^https://apps-for-ai-agents\.github\.io/awesome-app-mcp"
             --exclude "^https://helpx\.adobe\.com/"
             --exclude "^https://projects\.blender\.org/"
-            --exclude "^https://github\.com/mikamika06/awesome-app-mcp/(issues/new|actions)"
+            --exclude "^https://github\.com/apps-for-ai-agents/awesome-app-mcp/(issues/new|actions)"
             README.md CONTRIBUTING.md
           fail: true

@@ -13,9 +13,9 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-BASE = "https://mikamika06.github.io/awesome-app-mcp/"
+BASE = "https://apps-for-ai-agents.github.io/awesome-app-mcp/"
 PATH = "/awesome-app-mcp/"
-REPO = "https://github.com/mikamika06/awesome-app-mcp"
+REPO = "https://github.com/apps-for-ai-agents/awesome-app-mcp"
 WIDER = "https://github.com/punkpeye/awesome-mcp-servers"
 SKIP = {"Contents", "Licence", "What counts"}
 OURS = ("Affiche", "voxyard", "earful", "Underpaint", "Ledge", "Playset")
@@ -706,6 +706,7 @@ def main():
     (out / "entries.json").write_text(json.dumps(
         {"count": n, "official": k, "checked": checked, "source": REPO, "entries": entries},
         ensure_ascii=False, indent=1))
+    (out / "a4c309187af055a4940e855602bbdc19.txt").write_text("a4c309187af055a4940e855602bbdc19\n")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
     last = iso(checked) or modified[:10]
     urls = [BASE] + [f"{BASE}{p['slug']}/" for p in pages]

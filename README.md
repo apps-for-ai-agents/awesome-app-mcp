@@ -1,16 +1,16 @@
 <div align="center">
 
-<p><a href="https://mikamika06.github.io/awesome-app-mcp/"><img src="media/banner.svg" width="880" alt="Awesome App MCP: MCP servers that let Claude Code and other AI agents drive real apps"></a></p>
+<p><a href="https://apps-for-ai-agents.github.io/awesome-app-mcp/"><img src="media/banner.svg" width="880" alt="Awesome App MCP: MCP servers that let Claude Code and other AI agents drive real apps"></a></p>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Links](https://github.com/mikamika06/awesome-app-mcp/actions/workflows/links.yml/badge.svg)](https://github.com/mikamika06/awesome-app-mcp/actions/workflows/links.yml)
-[![Entries](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmikamika06.github.io%2Fawesome-app-mcp%2Fentries.json&query=%24.count&label=entries&color=5ee7ff&style=flat)](https://mikamika06.github.io/awesome-app-mcp/)
+[![Links](https://github.com/apps-for-ai-agents/awesome-app-mcp/actions/workflows/links.yml/badge.svg)](https://github.com/apps-for-ai-agents/awesome-app-mcp/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapps-for-ai-agents.github.io%2Fawesome-app-mcp%2Fentries.json&query=%24.count&label=entries&color=5ee7ff&style=flat)](https://apps-for-ai-agents.github.io/awesome-app-mcp/)
 ![Checked](https://img.shields.io/badge/last%20checked-23%20Dec%202026-ffbf47?style=flat)
 
 **MCP servers and bridges that let Claude Code, Cursor, Codex and other AI agents drive real apps:<br>Blender, Figma, Unity, Godot, Ableton, DaVinci Resolve, KiCad, FreeCAD, Minecraft, Excel and more.**
 <br>Every link was opened before it went in. Dead links are caught every week.
 
-[**Search the list**](https://mikamika06.github.io/awesome-app-mcp/) · [**Suggest an entry**](https://github.com/mikamika06/awesome-app-mcp/issues/new?template=entry.yml) · [**Rules for entries**](CONTRIBUTING.md)
+[**Search the list**](https://apps-for-ai-agents.github.io/awesome-app-mcp/) · [**Suggest an entry**](https://github.com/apps-for-ai-agents/awesome-app-mcp/issues/new?template=entry.yml) · [**Rules for entries**](CONTRIBUTING.md)
 
 </div>
 
@@ -50,13 +50,13 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 - [Sketch MCP Server](https://www.sketch.com/docs/mcp-server/) (official) - Sketch's built-in local MCP server in the Mac app: the agent reads and changes the open document, exports assets for handoff, audits the design system and builds new screens from existing components.
 - [Framer MCP](https://www.framer.com/developers/mcp) (official) - Framer's hosted MCP server: the agent inspects a Framer project, creates pages and edits layouts across breakpoints with the project's own components, manages CMS collections and works on a branch for review.
 - [Webflow MCP server](https://developers.webflow.com/mcp) (official) - Webflow's hosted MCP server: the agent builds and edits a site's elements, classes, components and variables, creates pages, manages CMS collections, assets and custom code, and reads site analytics.
-- [Underpaint](https://github.com/mikamika06/underpaint) - A Figma-style editor with an MCP server in one binary: the agent designs app and web screens as text, people edit them on the canvas, and they export to React and HTML.
+- [Underpaint](https://github.com/apps-for-ai-agents/underpaint) - A Figma-style editor with an MCP server in one binary: the agent designs app and web screens as text, people edit them on the canvas, and they export to React and HTML.
 
 ### Canva and Affinity
 
 - [Canva MCP](https://canva.dev/docs/mcp/) (official) - Canva's remote MCP server: the agent generates and edits designs, searches the design library, uploads assets, uses brand kits and templates, exports to PDF, PNG, PPTX or MP4, and adds comments.
 - [Affinity MCP server](https://www.affinity.studio/help/ai-connector-setup) (official) - Affinity by Canva has a built-in local MCP server: Claude runs scripts in the open Affinity document for batch edits, layer renaming, resizing and export, and can save finished workflows to the Scripts panel.
-- [Affiche](https://github.com/mikamika06/affiche) - A Canva alternative for agents in one binary with an MCP server: the agent writes a short text file and gets posters, social posts, thumbnails and slides as PNG, print PDF and SVG, each one checked.
+- [Affiche](https://github.com/apps-for-ai-agents/affiche) - A Canva alternative for agents in one binary with an MCP server: the agent writes a short text file and gets posters, social posts, thumbnails and slides as PNG, print PDF and SVG, each one checked.
 
 ### Photoshop, Illustrator and InDesign
 
@@ -147,7 +147,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 
 - [Godot AI](https://github.com/hi-godot/godot-ai) - A Godot editor add-on with a Python MCP server: the agent builds scenes, edits scripts, connects signals and runs tests in the open Godot 4.7+ editor.
 - [Godot MCP Native](https://github.com/yurineko73/Godot-MCP-Native) - A Godot plugin that runs the MCP server inside the editor with no Node.js: 158 tools for nodes, scenes, scripts, debugging and project settings, plus a gdmcp CLI for shell agents.
-- [Ledge](https://github.com/mikamika06/ledge) - Plays Godot 4 platformer scenes headless through an MCP server and CLI, and tells the agent why a level cannot be finished, such as a jump that is too high, in Godot pixels.
+- [Ledge](https://github.com/apps-for-ai-agents/ledge) - Plays Godot 4 platformer scenes headless through an MCP server and CLI, and tells the agent why a level cannot be finished, such as a jump that is too high, in Godot pixels.
 
 ### Roblox Studio
 
@@ -162,7 +162,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 - [bevy_brp_mcp](https://github.com/natepiano/bevy_brp) - An MCP server over the Bevy Remote Protocol: the agent launches Bevy apps, queries and mutates entities, components and resources, watches changes, and with bevy_brp_extras takes screenshots and sends keys.
 - [RPG Maker MZ MCP Server](https://github.com/Redseb/rpgmaker-mz-mcp) - An MCP server for RPG Maker MZ projects: the agent writes actors, skills, items, enemies, maps, tiles and events straight into the project data, with a Claude Code plugin that adds authoring skills.
 - [GameMaker MCP Server](https://github.com/yearningss/gamemaker-mcp) - An MCP server for GameMaker projects: the agent inspects and edits objects, rooms, sprites and GML in a .yyp project with guarded writes, runs static checks, and compiles or runs it through Igor.
-- [Playset](https://github.com/mikamika06/playset) - A small 3D game engine in one binary with an MCP server: the agent builds a game from ready blocks and prefabs, bots playtest it at three skill levels, and it exports as one HTML file.
+- [Playset](https://github.com/apps-for-ai-agents/playset) - A small 3D game engine in one binary with an MCP server: the agent builds a game from ready blocks and prefabs, bots playtest it at three skill levels, and it exports as one HTML file.
 
 ## Minecraft and voxel worlds
 
@@ -173,7 +173,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 - [MCP Fabric](https://github.com/denfry/mcpfabric) - A Fabric and NeoForge mod with an MCP server for Minecraft Java 1.21.1 to 26.3: the agent moves, mines, builds and fights, inspects blocks, entities and chat, takes screenshots and runs server commands.
 - [Froxel](https://github.com/theromis/Froxel) - A Rust voxel editor that opens MagicaVoxel .vox files and has a built-in MCP server: the agent places voxels, fills shapes, sets palettes, adds bones and clips, exports glTF and path-traces previews.
 - [minecraft-bedrock-education-mcp](https://github.com/Mming-Lab/minecraft-bedrock-education-mcp) - An MCP server for Minecraft Education and Bedrock: the game connects to it over WebSocket, the agent places whole builds in one call, and a behaviour-pack add-on reads the world back.
-- [voxyard](https://github.com/mikamika06/voxyard) - A voxel building world in one binary with an MCP server, not Minecraft itself: the agent builds from blocks and blueprints, and a check reports dark rooms, roof holes and doors nobody can reach.
+- [voxyard](https://github.com/apps-for-ai-agents/voxyard) - A voxel building world in one binary with an MCP server, not Minecraft itself: the agent builds from blocks and blueprints, and a check reports dark rooms, roof holes and doors nobody can reach.
 
 ## Audio and music
 
@@ -187,7 +187,7 @@ Not here: connectors to SaaS data (Slack, Jira, GitHub), hosted image, music or 
 - [FL Studio MCP Server](https://github.com/karl-andres/fl-studio-mcp) - An MCP server with an FL Studio MIDI controller script and Piano Roll script: the agent controls transport, writes melodies into the Piano Roll, adjusts the mix and automates plugin parameters.
 - [Logic Pro MCP](https://github.com/MongLong0214/logic-pro-mcp) - A Swift MCP server for Logic Pro on macOS that works through Accessibility, Apple Events and virtual MIDI: the agent drives transport, tracks, mixer, MIDI, plug-ins and projects, and reads each change back.
 - [reaper-mcp](https://github.com/bonfire-systems/reaper-mcp) - An MCP server that drives a running REAPER through the reapy distant API: the agent manages projects, tracks and templates, writes MIDI, adds FX, mixes, masters, renders and analyzes audio.
-- [earful](https://github.com/mikamika06/earful) - A small DAW with an MCP server: the agent writes a track as text; earful renders WAV and MIDI with sampled instruments, masters it and reports problems like a bar that does not add up.
+- [earful](https://github.com/apps-for-ai-agents/earful) - A small DAW with an MCP server: the agent writes a track as text; earful renders WAV and MIDI with sampled instruments, masters it and reports problems like a bar that does not add up.
 
 ### Max/MSP, SuperCollider and Strudel
 
